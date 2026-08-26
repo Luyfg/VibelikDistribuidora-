@@ -1,240 +1,237 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Vibelik Distribuidora</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+<title>Vibelik Distribuidora</title>
 
-    body {
-      font-family: Arial, sans-serif;
-      background: #080808;
-      color: white;
-    }
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
 
-    header {
-      padding: 20px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      border-bottom: 1px solid #222;
-    }
+body {
+    font-family: Arial, sans-serif;
+    background: #080808;
+    color: white;
+}
 
-    .logo {
-      font-size: 22px;
-      font-weight: bold;
-    }
+header {
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #222;
+}
 
-    .logo span {
-      color: #9b5cff;
-    }
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
 
-    nav a {
-      color: white;
-      text-decoration: none;
-      margin-left: 15px;
-      font-size: 14px;
-    }
+.logo span {
+    color: #9b5cff;
+}
 
-    .hero {
-      text-align: center;
-      padding: 90px 20px;
-      background: linear-gradient(135deg, #12001f, #080808);
-    }
+.login {
+    color: white;
+    text-decoration: none;
+    border: 1px solid #444;
+    padding: 10px 16px;
+    border-radius: 10px;
+}
 
+.hero {
+    text-align: center;
+    padding: 80px 20px 60px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #9b5cff;
+}
+
+.hero p {
+    color: #aaa;
+    font-size: 18px;
+    line-height: 1.6;
+    max-width: 600px;
+    margin: auto;
+}
+
+.buttons {
+    margin-top: 35px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    max-width: 350px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.button {
+    display: block;
+    padding: 16px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: bold;
+    text-align: center;
+}
+
+.primary {
+    background: #9b5cff;
+    color: white;
+}
+
+.secondary {
+    background: #171717;
+    color: white;
+    border: 1px solid #333;
+}
+
+.features {
+    padding: 30px 20px 70px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.features h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.card {
+    background: #111;
+    border: 1px solid #242424;
+    padding: 25px;
+    border-radius: 16px;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #999;
+    line-height: 1.5;
+    font-size: 14px;
+}
+
+footer {
+    text-align: center;
+    padding: 30px 20px;
+    border-top: 1px solid #222;
+    color: #777;
+    font-size: 14px;
+}
+
+@media (max-width: 700px) {
     .hero h1 {
-      font-size: 42px;
-      margin-bottom: 18px;
-    }
-
-    .hero h1 span {
-      color: #9b5cff;
-    }
-
-    .hero p {
-      color: #bbb;
-      max-width: 600px;
-      margin: auto;
-      line-height: 1.6;
-    }
-
-    .buttons {
-      margin-top: 30px;
-    }
-
-    .button {
-      display: inline-block;
-      padding: 14px 24px;
-      margin: 5px;
-      border-radius: 10px;
-      text-decoration: none;
-      font-weight: bold;
-    }
-
-    .primary {
-      background: #9b5cff;
-      color: white;
-    }
-
-    .secondary {
-      border: 1px solid #555;
-      color: white;
-    }
-
-    section {
-      padding: 60px 20px;
-      max-width: 1000px;
-      margin: auto;
-    }
-
-    section h2 {
-      text-align: center;
-      margin-bottom: 35px;
-      font-size: 30px;
+        font-size: 34px;
     }
 
     .cards {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 20px;
+        grid-template-columns: 1fr;
     }
-
-    .card {
-      background: #111;
-      border: 1px solid #252525;
-      border-radius: 15px;
-      padding: 25px;
-    }
-
-    .card h3 {
-      margin-bottom: 12px;
-    }
-
-    .card p {
-      color: #aaa;
-      line-height: 1.5;
-    }
-
-    .steps {
-      text-align: center;
-      color: #bbb;
-      line-height: 2;
-    }
-
-    footer {
-      text-align: center;
-      padding: 30px;
-      border-top: 1px solid #222;
-      color: #777;
-      font-size: 14px;
-    }
-
-    @media (max-width: 600px) {
-      .hero h1 {
-        font-size: 32px;
-      }
-
-      nav a {
-        display: none;
-      }
-    }
-  </style>
+}
+</style>
 </head>
 
 <body>
 
-  <header>
-    <div class="logo">Vibelik<span>Distribuidora</span></div>
+<header>
+    <div class="logo">
+        Vibelik<span>🎵</span>
+    </div>
 
-    <nav>
-      <a href="#inicio">Início</a>
-      <a href="#como-funciona">Como funciona</a>
-      <a href="#artistas">Artistas</a>
-    </nav>
-  </header>
+    <a href="#" class="login">
+        Entrar
+    </a>
+</header>
 
-  <main>
+<section class="hero">
 
-    <section class="hero" id="inicio">
-      <h1>Sua música.<br><span>Seu momento.</span></h1>
+    <h1>
+        Sua música.<br>
+        <span>Sua Vibelik.</span>
+    </h1>
 
-      <p>
-        A Vibelik Distribuidora é uma plataforma criada para ajudar
-        artistas independentes a organizar e preparar seus lançamentos.
-      </p>
+    <p>
+        Distribua sua música de forma simples, rápida e gratuita.
+        A Vibelik foi criada para ajudar artistas a colocarem seus
+        lançamentos no mundo.
+    </p>
 
-      <div class="buttons">
-        <a class="button primary" href="#enviar">Enviar música</a>
-        <a class="button secondary" href="#como-funciona">Saiba mais</a>
-      </div>
-    </section>
+    <div class="buttons">
 
-    <section id="artistas">
-      <h2>Feita para artistas</h2>
-
-      <div class="cards">
-
-        <div class="card">
-          <h3>🎵 Seus lançamentos</h3>
-          <p>
-            Organize suas músicas, capas e informações de lançamento
-            em um só lugar.
-          </p>
-        </div>
-
-        <div class="card">
-          <h3>📊 Organização</h3>
-          <p>
-            Acompanhe o status dos seus lançamentos de forma simples.
-          </p>
-        </div>
-
-        <div class="card">
-          <h3>🚀 Independência</h3>
-          <p>
-            Uma plataforma pensada para artistas independentes.
-          </p>
-        </div>
-
-      </div>
-    </section>
-
-    <section id="como-funciona">
-      <h2>Como funciona?</h2>
-
-      <div class="steps">
-        <p>1️⃣ Cadastre seu lançamento</p>
-        <p>2️⃣ Envie as informações da música</p>
-        <p>3️⃣ Nossa equipe analisa o lançamento</p>
-        <p>4️⃣ O lançamento fica pronto para distribuição</p>
-      </div>
-    </section>
-
-    <section id="enviar">
-      <h2>Comece seu lançamento</h2>
-
-      <div style="text-align:center;">
-        <p style="color:#aaa; margin-bottom:25px;">
-          Em breve você poderá enviar sua música diretamente pela Vibelik.
-        </p>
-
-        <a class="button primary" href="#inicio">
-          Voltar ao início
+        <a href="#" class="button primary">
+            🚀 Começar agora
         </a>
-      </div>
-    </section>
 
-  </main>
+        <a href="#" class="button secondary">
+            👤 Área do artista
+        </a>
 
-  <footer>
-    © 2026 Vibelik Distribuidora — Todos os direitos reservados.
-  </footer>
+        <a href="#" class="button secondary">
+            🎵 Enviar lançamento
+        </a>
+
+    </div>
+
+</section>
+
+<section class="features">
+
+    <h2>Feito para artistas 🎧</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>🎵 Lançamentos</h3>
+            <p>
+                Envie suas músicas e organize seus lançamentos
+                em um só lugar.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🤖 Análise automática</h3>
+            <p>
+                Uma análise inicial ajuda a identificar possíveis
+                problemas antes da revisão.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>⚡ Rápida e simples</h3>
+            <p>
+                Uma plataforma pensada para ser fácil de usar
+                até pelo celular.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    © 2026 Vibelik Distribuidora
+    <br><br>
+    Distribuindo música para novos artistas.
+</footer>
 
 </body>
 </html>
